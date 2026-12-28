@@ -8,11 +8,11 @@ Basé à Fès, au Maroc, je crée des sites web, des applications métier et des
 
 ## Projets phares
 
-- **[SYM GLOBAL](https://sym.bhsshop.store)** — logiciel de gestion pour Windows et Android ; téléchargements publics dans [SYM-GLOBAL-releases](https://github.com/Yassi3/SYM-GLOBAL-releases).
+- **[SYM GLOBAL](https://sym.bhsshop.store)** — logiciel de gestion pour Windows et Android ; téléchargements publics dans [SYM-GLOBAL-releases](https://github.com/YassineBouhsousse/SYM-GLOBAL-releases).
 - **Mizanfactur (BHS)** — application de facturation et de gestion.
 - **[Portfolio personnel](https://yassine-bouhsousse-portfolio.bhsstore.workers.dev)** — site déployé sur Cloudflare Workers + KV.
 - **Catalogue pièces auto** — catalogue en ligne pour pièces automobiles.
-- **[9isas-anbyaa](https://github.com/Yassi3/9isas-anbyaa)** — application web JavaScript.
+- **[9isas-anbyaa](https://github.com/YassineBouhsousse/9isas-anbyaa)** — application web JavaScript.
 
 ## Services
 
