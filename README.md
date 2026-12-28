@@ -1,16 +1,31 @@
-## Hi there 👋
+# Yassine Bouhsousse — Développeur web & services digitaux
 
-<!--
-**Yassi3/Yassi3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Basé à Fès, au Maroc, je crée des sites web, des applications métier et des produits digitaux pour les entreprises et les commerces, notamment à travers **SYM GLOBAL** et **BHS**.
 
-Here are some ideas to get you started:
+- 🌐 Portfolio : https://yassine-bouhsousse-portfolio.bhsstore.workers.dev
+- 🚀 SYM GLOBAL : https://sym.bhsshop.store
+- 📍 Fès, Maroc
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets phares
+
+- **[SYM GLOBAL](https://sym.bhsshop.store)** — logiciel de gestion pour Windows et Android ; téléchargements publics dans [SYM-GLOBAL-releases](https://github.com/Yassi3/SYM-GLOBAL-releases).
+- **Mizanfactur (BHS)** — application de facturation et de gestion.
+- **[Portfolio personnel](https://yassine-bouhsousse-portfolio.bhsstore.workers.dev)** — site déployé sur Cloudflare Workers + KV.
+- **Catalogue pièces auto** — catalogue en ligne pour pièces automobiles.
+- **[9isas-anbyaa](https://github.com/Yassi3/9isas-anbyaa)** — application web JavaScript.
+
+## Services
+
+- Création de sites web professionnels
+- Applications de gestion et de facturation
+- Catalogues et boutiques en ligne
+- Déploiement et maintenance (Cloudflare, GitHub)
+
+## Stack technique
+
+TypeScript · JavaScript · Cloudflare Workers · Cloudflare KV · GitHub Releases
+
+## Contact
+
+- Portfolio : https://yassine-bouhsousse-portfolio.bhsstore.workers.dev
+- SYM GLOBAL : https://sym.bhsshop.store
